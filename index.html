@@ -234,6 +234,18 @@
       text-align: right;
       flex-shrink: 0;
     }
+    a.rs-paper-num, a.rs-paper-subnum {
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.15s, opacity 0.15s;
+    }
+    a.rs-paper-num:hover, a.rs-paper-subnum:hover {
+      color: #e8d9a8;
+      text-decoration: none;
+    }
+    a.rs-paper-num.rs-copied, a.rs-paper-subnum.rs-copied {
+      color: #7a9a6a;
+    }
     .rs-paper-title {
       font-size: 16px;
       color: #ffffff;
@@ -704,14 +716,18 @@
   <h1 class="rs-doc-title">Redacted Science Research Initiative</h1>
   <p class="rs-doc-subtitle">Complete Works Compilation</p>
   <div class="rs-meta">
-    <span class="rs-meta-text">Jim Craddock &nbsp;·&nbsp; #TheArchitect &nbsp;·&nbsp; May 2026</span>
+    <span class="rs-meta-text">Jim Craddock &nbsp;·&nbsp; #TheArchitect &nbsp;·&nbsp; June 2026</span>
     <div class="rs-revisions-wrap">
       <button class="rs-revisions-btn" id="revBtn" aria-expanded="false" aria-controls="revPanel">
         Revision History<span class="rs-revisions-caret">▼</span>
       </button>
       <div class="rs-revisions-panel" id="revPanel" role="region" aria-label="Revision history">
         <div class="rs-revision-row">
-          <span class="rs-revision-date">20260615</span>
+          <span class="rs-revision-date">20260604</span>
+          <span class="rs-revision-note">Pan-Mammalian V3 abstract (8→14 refs unchanged from V2; substantive language firming): symbionts now correctly classified as host-adapted yeasts from the Saccharomycotina subphylum spanning multiple yeast families (Debaryomycetaceae/Metschnikowiaceae CTG-Ser clade + Saccharomycetaceae), not all Saccharomycetaceae. Architecture strengthened as a convergent-across-families argument: partnership architecture has emerged convergently across multiple unrelated yeast lineages, indicating selection at the mammalian-yeast interface level rather than at any specific yeast lineage. Paper A summary frame note taxonomy corrected to match. Pan-Mammalian summary adds dedicated convergent-architecture paragraph. Paper B V8 (234→236 refs) — one sentence added to end of opening abstract paragraph framing the East African Rift saline oscillations as a forge providing directed evolution that deepened symbiotic structural dependence each cycle. Implications V2 (26→33 refs) — abstract rewritten with full receptor and environmental sensor inventory in opening, game-theoretic obligate-coupling argument and managed-phase-transition framing, and cadaveric pituitary growth hormone archive (Jaunmuktane 2015, Purro 2018, Banerjee 2024) reinterpreted as iatrogenic stuck-state <em>Candida</em> transfer with Aβ as host encapsulation residue; summary updated with dedicated paragraph on the iatrogenic AD reading. Linkable shortcuts to each paper added: clicking a paper number copies a direct slug link to clipboard (e.g., #alzheimers, #implications) with brief ✓ feedback. Metatext dateline updated from May to June 2026.</span>
+        </div>
+        <div class="rs-revision-row">
+          <span class="rs-revision-date">20260512</span>
           <span class="rs-revision-note">Stuck-State Umbrella V2 (12→37 refs) — abstract and summary rewritten to incorporate nine conditions (added Alzheimer's), three cross-disease cellular and host architecture mechanisms (bifurcated SOX9 rheostat, APOE4 as host-symbiont architecture variant, cholesterol axis as substrate-and-signaling junction), and updated therapeutic framework (added exercise as fourth component). Single measurable variable terminology updated from "quorum sensing density" to "organism colonization density". Alzheimer V2 (74→81 refs) — abstract updated with three-compartment cellular model (Bell/Chen 2025 astrocyte subsets + Huang 2026 CHIP-microglia of bone-marrow origin), APOE4 reframed as host-symbiont architecture variant (Oriá/Trumble/Zhao/Lathika cross-cultural cognitive evidence), anti-SOX9 source named (Hedstrand 2001 APECED) with explicit prediction-versus-documentation epistemic clarity, new siSOX9 nanoparticle differential-failure prediction; summary paragraphs on patient subpopulations, cellular machinery, and therapeutic prediction updated to match. Paper B summary timeframe corrected from "millions of years" to "hundreds of thousands of years" (Plio-Pleistocene human-lineage scope, not clade-wide). Docx aside rendering corrected to match HTML convention: plain brackets surrounding italic content rather than fully italicized.</span>
         </div>
         <div class="rs-revision-row">
@@ -779,9 +795,9 @@
   </p>
 
   <!-- ============================================================ PAPER 1 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="biochemical-computer">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">1.</span>
+      <a class="rs-paper-num" href="#biochemical-computer" data-slug="biochemical-computer" title="Copy direct link">1.</a>
       <h2 class="rs-paper-title">Candida albicans as a Biochemical Computer</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p1s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -802,7 +818,7 @@
       <p class="rs-para">A worked example of the governance running through the system: the organism reads acetylcholine directly through its muscarinic-like cholinergic receptor, but does not sense catecholamines at all — Wurster et al. (2021) tested epinephrine and norepinephrine against <em>C. albicans</em> and found no growth, morphology, or virulence response. It does not need to. By modulating endocannabinoid tone, the organism activates pre-synaptic CB1 receptors on sympathetic nerve terminals, which inhibits norepinephrine release. The pharmacological confirmation is guanfacine, an alpha-2 agonist that achieves the same effect at the same terminals through a parallel mechanism. <span class="rs-bracket">[<em>The parasympathetic gets read directly. The sympathetic gets governed at the faucet. The organism does not need to measure what it is already controlling.</em>]</span></p>
       <p class="rs-para">And here is the part of the model you can feel. Hyphal transit through the interstitial distribution layer activates mechanoreceptors. The clinical name for this sensation is <em>formication</em> — the feeling of something moving under the skin. Conventional medicine classifies it as a psychiatric symptom and prescribes accordingly. Under the framework, it is a real-time biomarker of organism activity, currently misclassified, and responsive to bedside mechanical and pharmacological tests inconsistent with central perceptual origin. <span class="rs-bracket">[<em>The "delusion" that something is moving under your skin is, in some patients, an accurate report. The error is in the listener, not the speaker.</em>]</span></p>
       <p class="rs-para">Individually, every piece of this is in the peer-reviewed literature, scattered across fungal journals nobody in mainstream medicine reads. <span class="rs-bracket">[<em>Seriously. Go look. Mycology is the unloved stepchild of microbiology.</em>]</span> Assembled, they describe an organism with sensing, processing, output, memory, distribution infrastructure, host counter-measures, a visible governance-load signature in roughly one out of five people, and a perceptual signal patients have been reporting accurately for decades. The argument is not that any single piece is new. The argument is that nobody has put the pieces together before, and when you do, the picture that emerges reframes the organism entirely.</p>
-      <p class="rs-para">One frame note: this paper is the human-lineage instance of a broader story. Each mammalian lineage carries its own host-adapted Saccharomycetaceae symbiont — <em>C. natalensis</em> in dogs, <em>C. tropicalis</em> in mice, <em>Kazachstania slooffiae</em> in pigs. The architecture is the constant. <em>C. albicans</em> is the human entry. <span class="rs-bracket">[<em>And we contend every human carries it. Survey detection rates reflect methodology limits, not biology.</em>]</span> The Pan-Mammalian Coevolution paper develops the broader picture; this one stays focused on the human case.</p>
+      <p class="rs-para">One frame note: this paper is the human-lineage instance of a broader story. Each mammalian lineage carries its own host-adapted yeast symbiont — <em>C. natalensis</em> in dogs, <em>C. tropicalis</em> in mice, <em>Kazachstania slooffiae</em> in pigs. These span multiple yeast families within the Saccharomycotina subphylum; the architecture is the constant, not the lineage. <em>C. albicans</em> is the human entry. <span class="rs-bracket">[<em>And we contend every human carries it. Survey detection rates reflect methodology limits, not biology.</em>]</span> The Pan-Mammalian Coevolution paper develops the broader picture; this one stays focused on the human case.</p>
       <p class="rs-para">The reader does not need to accept the full co-evolutionary story in Paper B to accept Paper A. Paper A stands on published findings alone. <span class="rs-bracket">[<em>Go check the citations. I'll wait.</em>]</span></p>
     </div>
 
@@ -817,9 +833,9 @@
   </div>
 
   <!-- ============================================================ PAPER 2 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="pan-mammalian">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">2.</span>
+      <a class="rs-paper-num" href="#pan-mammalian" data-slug="pan-mammalian" title="Copy direct link">2.</a>
       <h2 class="rs-paper-title">Redacted Science: The Pan-Mammalian Coevolution Hypothesis</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p2s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -836,7 +852,8 @@
       <p class="rs-para">All of them are shared across every land mammal. All of them have been preserved across roughly 200 million years of mammalian evolution. <span class="rs-bracket">[<em>Which means: whatever agreement your body has with this kind of organism, the deer in your backyard has its own version. So does the cow. So does the cat. So does the bat. Different fungus per lineage; same architecture across all of them.</em>]</span></p>
       <p class="rs-para">So this paper says the quiet part out loud: the coevolution didn't start with humans. It started with the mammalian body plan itself. The full clade gets a name — <strong><em>Mammalia candidus</em></strong> — and <em>Homo candidus</em> is reframed as a subset of that larger category. <span class="rs-bracket">[<em>We aren't a special case. We are a special instance of a general case. Every mammal is running some version of the same program.</em>]</span></p>
       <p class="rs-para">What distinguishes humans, then, isn't the presence of the symbiosis. It's the capacity for <strong>conscious, volitional participation</strong> in its physiological program. <span class="rs-bracket">[<em>A cow can't choose to fast through a phase transition. A cow can't recognize its own symptoms and modify its diet. A cow doesn't write papers about what's happening inside it. We can do all three. That's the difference that matters.</em>]</span></p>
-      <p class="rs-para">On detection: every human carries <em>C. albicans</em>. Every mammal carries its lineage-appropriate symbiont. The wildly variable detection rates in published mycobiome surveys reflect methodology limits, not biology — current methods are unreliable for biofilms and tissue-resident populations. <span class="rs-bracket">[<em>Apparent absence is a testing problem, not a colonization problem. We contend the colonization is universal across the clade. We expect the surveys to come into agreement once the methods catch up.</em>]</span></p>
+      <p class="rs-para">On detection: every human carries <em>C. albicans</em>. Every mammal carries its lineage-appropriate symbiont. The wildly variable detection rates in published mycobiome surveys reflect methodology limits, not biology — current methods are unreliable for biofilms and tissue-resident populations. <span class="rs-bracket">[<em>Apparent absence is a testing problem, not a colonization problem. We contend the colonization is universal across the clade.</em>]</span></p>
+      <p class="rs-para">And there's a sharper point V3 develops. These symbionts don't come from one yeast family. They span multiple yeast families within the Saccharomycotina subphylum — Debaryomycetaceae/Metschnikowiaceae (the CTG-Ser clade) and Saccharomycetaceae among them. The same partnership architecture has emerged <em>convergently</em> across unrelated yeast families partnered with different mammalian hosts. <span class="rs-bracket">[<em>Convergent across families means the architecture isn't a quirk of one lineage. It's a real selection pressure operating at the mammalian-yeast interface, independent of which yeast happens to fill the slot.</em>]</span></p>
       <p class="rs-para">This reframing has consequences the paper walks through. Veterinary medicine becomes a parallel evidence base — every "idiopathic" condition in dogs, cats, horses, and livestock is now a candidate for the same stuck-program analysis. <span class="rs-bracket">[<em>If the mechanism is pan-mammalian, so is the disease catalog.</em>]</span> Mycobiome research gets a clade-wide framing instead of a species-bounded one — comparative mycobiome ecology across mammals should reveal the program's variations. Idiopathic disease — in any mammal, not just humans — gets a unified candidate mechanism.</p>
       <p class="rs-para">The paper also positions this hypothesis alongside the companion <strong>Methylation/Neural Selection</strong> framework: Pan-Mammalian Coevolution describes the <strong>structural</strong> layer (what's conserved across 200 million years), and Methylation/Neural Selection describes the <strong>runtime</strong> layer (how the program gets configured and transmitted generationally). <span class="rs-bracket">[<em>Structure and runtime. The DNA and the software running on it. Both layers are needed to understand the whole architecture.</em>]</span></p>
       <p class="rs-para">The Saline Oscillation Hypothesis (next in this compilation) then provides the specific environmental mechanism that activated and deepened this pan-mammalian relationship in our ancestors during the East African Rift Plio-Pleistocene.</p>
@@ -845,20 +862,20 @@
     <div class="rs-content" id="p2a">
       <div class="rs-section-h">Abstract</div>
       <p class="rs-para">The Redacted Science framework (Craddock, Redacted Science) originally proposed that modern humans coevolved with a fungal symbiont, specifically <em>Candida</em>, producing a physiologically distinct phenotype designated <em>Homo candidus</em>. This paper extends that framing. The conserved mammalian interface systems through which the symbiont operates, including the hypothalamic-pituitary axis, the endocannabinoid system, sodium-potassium pump dynamics, renal concentrating mechanisms, and phagocytic immune pathways, are not uniquely human. They are shared across all land mammals and have been preserved across approximately 200 million years of mammalian evolution.</p>
-      <p class="rs-para">Recent comparative mycobiome studies document that each mammalian lineage carries its own host-adapted Saccharomycetaceae fungal symbiont: <em>C. albicans</em> in humans, <em>C. natalensis</em> in dogs, <em>C. tropicalis</em> in mice, <em>Kazachstania slooffiae</em> (the teleomorphic state of <em>Candida slooffiae</em>) in pigs. The conserved feature across the mammalian clade is the interface architecture, not the identity of any single organism. This paper therefore proposes that the coevolution did not originate with humans but with the mammalian body plan itself, and designates the full clade <em>Mammalia candidus</em>, with the specific organism varying by host lineage. <em>Homo candidus</em> is a subset of that broader category, distinguished not by the presence of the symbiosis but by the capacity for conscious, volitional participation in its physiological program.</p>
+      <p class="rs-para">Recent comparative mycobiome studies document that each mammalian lineage carries its own host-adapted yeast symbiont from the Saccharomycotina subphylum: <em>C. albicans</em> in humans, <em>C. natalensis</em> in dogs, <em>C. tropicalis</em> in mice, <em>Kazachstania slooffiae</em> (the teleomorphic state of <em>Candida slooffiae</em>) in pigs. These symbionts span multiple yeast families within the Saccharomycotina with the Debaryomycetaceae/Metschnikowiaceae (CTG-Ser clade) and the Saccharomycetaceae among them. The conserved feature across the mammalian clade is the interface architecture, not the identity of any specific yeast lineage. The framework's claim is therefore stronger than a single-lineage adaptation story: partnership architecture has emerged convergently across multiple yeast families partnered with different mammalian hosts, indicating that the architecture is selected for at the mammalian-yeast interface level rather than at any specific yeast lineage level. This paper therefore proposes that the coevolution did not originate with humans but with the mammalian body plan itself, and designates the full clade <em>Mammalia candidus</em>, with the specific organism varying by host lineage. <em>Homo candidus</em> is a subset of that broader category, distinguished not by the presence of the symbiosis but by the capacity for conscious, volitional participation in its physiological program.</p>
       <p class="rs-para">The Pan-Mammalian Coevolution hypothesis is argued to be complementary to the Methylation/Neural Selection hypothesis, describing respectively the structural and runtime layers of the same symbiotic architecture. The paper also addresses the detection variability problem documented across mammalian mycobiome surveys, arguing that conventional detection rates reflect methodology limits rather than true absence. Implications for human and veterinary medicine, mycobiome research, and the framing of idiopathic disease are discussed. A specific environmental mechanism for this coevolution is developed in the companion paper on the Saline Oscillation Hypothesis (Craddock, Saline Oscillation).</p>
     </div>
   </div>
 
   <!-- ============================================================ PAPER 3 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="saline-oscillation">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">3.</span>
+      <a class="rs-paper-num" href="#saline-oscillation" data-slug="saline-oscillation" title="Copy direct link">3.</a>
       <h2 class="rs-paper-title">The Saline Oscillation Hypothesis</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p3s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
         <button class="rs-toggle" data-target="p3a" aria-expanded="false">Abstract<span class="rs-caret">▼</span></button>
-        <span class="rs-refs">234 refs</span>
+        <span class="rs-refs">236 refs</span>
         <a class="rs-doi-btn" href="https://doi.org/10.5281/zenodo.19369715" target="_blank" rel="noopener">DOI ↗</a>
       </div>
     </div>
@@ -883,7 +900,7 @@
 
     <div class="rs-content" id="p3a">
       <div class="rs-section-h">Abstract</div>
-      <p class="rs-para">This paper extends the <em>Mammalia candidus</em> pan-mammalian co-evolution hypothesis (Craddock, Pan-Mammalian) by proposing a specific environmental mechanism: cyclical lake salinity variation in the East African Rift Valley during the Plio-Pleistocene as the driver that activated and deepened the symbiosis between <em>Candida</em> species and hominid hosts. Drawing on paleoclimatological evidence of alternating humid and arid periods producing dramatic lake-level and salinity oscillations (Maslin et al., 2014; Trauth et al., 2005), paleoanthropological evidence of concurrent hominid speciation and encephalization events (Shultz and Maslin, 2013), and established literature on the endocannabinoid system (ECS) as a conserved master regulatory system across mammals (Elphick, 2012), we propose that periodic exposure to increased electrolyte concentrations in drinking water followed by freshwater periods producing electrolyte disruption analogous to the syndrome of inappropriate antidiuretic hormone secretion (SIADH) provided the environmental conditions under which a fungal symbiont capable of managing host perfusion and electrolyte balance gained decisive selective advantage.</p>
+      <p class="rs-para">This paper extends the <em>Mammalia candidus</em> pan-mammalian co-evolution hypothesis (Craddock, Pan-Mammalian) by proposing a specific environmental mechanism: cyclical lake salinity variation in the East African Rift Valley during the Plio-Pleistocene as the driver that activated and deepened the symbiosis between <em>Candida</em> species and hominid hosts. Drawing on paleoclimatological evidence of alternating humid and arid periods producing dramatic lake-level and salinity oscillations (Maslin et al., 2014; Trauth et al., 2005), paleoanthropological evidence of concurrent hominid speciation and encephalization events (Shultz and Maslin, 2013), and established literature on the endocannabinoid system (ECS) as a conserved master regulatory system across mammals (Elphick, 2012), we propose that periodic exposure to increased electrolyte concentrations in drinking water followed by freshwater periods producing electrolyte disruption analogous to the syndrome of inappropriate antidiuretic hormone secretion (SIADH) provided the environmental conditions under which a fungal symbiont capable of managing host perfusion and electrolyte balance gained decisive selective advantage. This cycling of conditions served as a forge providing directed evolution in a localized area over a timescale allowing a focused advancement of evolution for both partners in the symbiosis.</p>
       <p class="rs-para">The symbiont's capacity to fill this role is not limited to the ECS. We present a synthesis of peer-reviewed evidence demonstrating that <em>Candida albicans</em> occupies a unique position in the mammalian internal ecology: it is the only organism in the host microbiome that simultaneously signals across kingdoms (to bacteria, competing fungi, and the mammalian host), possesses physical tissue mobility through hyphal morphological transition, and accesses the host's endogenous receptor infrastructure. Confirmed molecular targets of <em>C. albicans</em> metabolites include nuclear transcription factors (FXR, PPARs), voltage-gated calcium channels, GABA-A neurotransmitter receptors, the GLP-1 incretin system, cholinergic receptors, and multiple arms of both innate and adaptive immunity. The endocannabinoid system, while the primary and most ancient interface, represents the trunk of a signaling architecture whose canopy extends across the broader GPCR superfamily and beyond. We reinterpret farnesol, the first quorum-sensing molecule identified in a eukaryote (Hornby et al., 2001), not as a self-regulatory signal but as a multi-target effector molecule deployed to manage the host environment, consistent with the twenty-five-year absence of any identified farnesol receptor in <em>C. albicans</em> itself. The organism possesses confirmed receptors or binding proteins for at least six classes of host hormone, including estrogen, luteinizing hormone, corticosteroids, and androgens, while governing additional endocrine axes through upstream management of pituitary perfusion and ECS-mediated signaling — a two-tier architecture in which the organism senses hormones that provide inbound information and modulates hormones it controls through the producing gland. This same architecture drives increased melanin production as an emergent byproduct, both systemically via elevated pituitary α-MSH output and locally via TLR4 recognition and PGE₂ stimulation of epidermal melanocytes, providing an additive driver to conventional UV-folate selection and helping explain the geographic distribution of extreme pigmentation in modern African populations (Jablonski &amp; Chaplin, 2000; Tapia et al., 2014).</p>
       <p class="rs-para">The framework further demonstrates that the same biochemical computer architecture, when disrupted by high-potency exogenous THC, produces cannabinoid hyperemesis syndrome (CHS) as an interface-overload state, resolving the paradoxical tissue-specific CB1 downregulation, TRPV1 dysregulation, and compulsive hot-shower relief through Hgt4 glucose sensing and arachidonic-acid competition while unifying immune activation patterns absent ECS transcript changes (Meltzer et al., 2025; GSE303922).</p>
       <p class="rs-para">The framework is applied to cannabinoid hyperemesis syndrome (CHS), a condition of rising prevalence that lacks a consensus mechanism in the standard pharmacological model. The organism-mediated model resolves three longstanding gaps — tissue-specific differential downregulation of CB1 receptors (brain vs. gut), TRPV1 dysregulation, and the compulsive hot-shower phenomenon — while unifying the immune activation profile and absence of ECS transcript changes reported in a 2025 whole-blood RNA-seq study (Meltzer et al., 2025; GSE303922). It positions CHS as an interface-disruption state in which high-potency THC overloads the symbiont's primary signaling channels, triggering a positive-feedback loop driven by Hgt4 glucose sensing and arachidonic-acid competition.</p>
@@ -896,9 +913,9 @@
   </div>
 
   <!-- ============================================================ PAPER 4 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="endocrine-interface">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">4.</span>
+      <a class="rs-paper-num" href="#endocrine-interface" data-slug="endocrine-interface" title="Copy direct link">4.</a>
       <h2 class="rs-paper-title">Pituitary and Thyroid: Two Sites in the Endocrine Interface Architecture</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p4s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -929,9 +946,9 @@
   </div>
 
   <!-- ============================================================ PAPER 5 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="umbrella">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">5.</span>
+      <a class="rs-paper-num" href="#umbrella" data-slug="umbrella" title="Copy direct link">5.</a>
       <h2 class="rs-paper-title">Chronic Disease as Stuck Program Modes of the Candida albicans Biochemical Computer</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p5s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -962,9 +979,9 @@
   </div>
 
   <!-- ============================================================ PAPER 6 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="t2d">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">6.</span>
+      <a class="rs-paper-num" href="#t2d" data-slug="t2d" title="Copy direct link">6.</a>
       <h2 class="rs-paper-title">Type 2 Diabetes as a Stuck Program Mode</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p6s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -990,9 +1007,9 @@
   </div>
 
   <!-- ============================================================ PAPER 7 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="obesity">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">7.</span>
+      <a class="rs-paper-num" href="#obesity" data-slug="obesity" title="Copy direct link">7.</a>
       <h2 class="rs-paper-title">Obesity as a Stuck Program Mode</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p7s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1018,9 +1035,9 @@
   </div>
 
   <!-- ============================================================ PAPER 8 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="anorexia">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">8.</span>
+      <a class="rs-paper-num" href="#anorexia" data-slug="anorexia" title="Copy direct link">8.</a>
       <h2 class="rs-paper-title">Anorexia Nervosa as a Stuck Program Mode</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p8s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1046,9 +1063,9 @@
   </div>
 
   <!-- ============================================================ PAPER 9 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="ibs">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">9.</span>
+      <a class="rs-paper-num" href="#ibs" data-slug="ibs" title="Copy direct link">9.</a>
       <h2 class="rs-paper-title">Irritable Bowel Syndrome as a Stuck Program Mode</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p9s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1074,9 +1091,9 @@
   </div>
 
   <!-- ============================================================ PAPER 10 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="parkinsons">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">10.</span>
+      <a class="rs-paper-num" href="#parkinsons" data-slug="parkinsons" title="Copy direct link">10.</a>
       <h2 class="rs-paper-title">Parkinson's Disease as a Potential Stuck Program Mode (Speculative)</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p10s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1101,9 +1118,9 @@
   </div>
 
   <!-- ============================================================ PAPER 11 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="alzheimers">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">11.</span>
+      <a class="rs-paper-num" href="#alzheimers" data-slug="alzheimers" title="Copy direct link">11.</a>
       <h2 class="rs-paper-title">Alzheimer's Disease Through the Symbiont Lens: Candida albicans, Amyloid as Defensive Encapsulation, and the SOX9-MEGF10-Hk1 Astrocyte Triad</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p11s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1135,14 +1152,14 @@
   </div>
 
   <!-- ============================================================ PAPER 12 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="implications">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">12.</span>
+      <a class="rs-paper-num" href="#implications" data-slug="implications" title="Copy direct link">12.</a>
       <h2 class="rs-paper-title">Implications of Recognizing Candida albicans as a Biochemical Computer</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p12s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
         <button class="rs-toggle" data-target="p12a" aria-expanded="false">Abstract<span class="rs-caret">▼</span></button>
-        <span class="rs-refs">26 refs</span>
+        <span class="rs-refs">33 refs</span>
         <a class="rs-doi-btn" href="https://doi.org/10.5281/zenodo.19488040" target="_blank" rel="noopener">DOI ↗</a>
       </div>
     </div>
@@ -1152,21 +1169,22 @@
       <p class="rs-para">Here is the mechanical consequence of the receptor inventory in Paper A: <em>Candida albicans</em> has documented access to at least thirteen host signaling systems <span class="rs-bracket">[<em>estrogen, luteinizing hormone, corticosteroids, androgens, acetylcholine, glucose, lactate, tryptophan, arachidonic acid, mast cells, endocannabinoid tone, pituitary perfusion, and the entire cascade of hormones that the pituitary controls</em>]</span>. Every one of those interfaces maps onto a cluster of conditions that your doctor's textbook describes with the phrase "unknown etiology" or "multifactorial." <span class="rs-bracket">[<em>Medical Latin for "we have no idea."</em>]</span></p>
       <p class="rs-para">The list: depression, autoimmune disease, obesity, migraine, fibromyalgia, PCOS, endometriosis, dysautonomia, chronic fatigue, irritable bowel syndrome, substance use disorders — and that's the conservative version. The aggregate U.S. cost-of-illness for these categories exceeds $2 trillion annually. <span class="rs-bracket">[<em>Roughly 40% of the nation's $5.3 trillion in total healthcare spending. Trillion with a T.</em>]</span></p>
       <p class="rs-para">The paper argues that treating all of these as independent diseases with separate research funding, separate clinical guidelines, and separate pharmaceutical pipelines is the largest misallocation of medical resources in history. <span class="rs-bracket">[<em>Not a misallocation. The largest. I'm not hedging that.</em>]</span> A game-theoretic analysis then demonstrates that after approximately one million years of coevolution, the host-organism relationship is obligate <span class="rs-bracket">[<em>you can't get rid of it without breaking yourself; unmanaged, it breaks you anyway</em>]</span>. So, it's time we figure out a new way of medicine and consider a change in our future.</p>
+      <p class="rs-para">V2 develops a new thread the framework now lets you see. The cadaveric pituitary growth hormone literature — Jaunmuktane 2015, Purro 2018, Banerjee 2024 — documents transmission of amyloid β pathology from cadaveric donor pituitaries to recipient patients. The standard reading: prion-like Aβ transmission. The framework reads it differently. The donor pituitaries were colonization sites carrying stuck-state <em>Candida</em>; what got transmitted was the organism, not the Aβ. The Aβ in donor tissue is encapsulation residue — what the host built around the organism, not the transmissible agent. <span class="rs-bracket">[<em>Same data, different mechanism. The empirical fork is testable. The donation-screening implication extends to organ supply chains beyond pituitary growth hormone.</em>]</span></p>
       <p class="rs-para">Under managed conditions, the organism's maintenance functions — glucose regulation, cholesterol management, immune calibration, cardiovascular governance, infection suppression — produce the physiological platform the series designates <em>Homo candidus</em>. <span class="rs-bracket">[<em>The version of you the program was built for.</em>]</span> The chronic diseases that currently define the aging trajectory are reframed not as inevitable features of getting older but as consequences of unmanaged program advancement. If phase transition intervals can be maintained, the implications for human longevity are measured not in years but in decades.</p>
       <p class="rs-para">A brief methodological note: the author's self-citations here are unusual because the original 1995 framework was subsequently removed from institutional access and citation indices. <span class="rs-bracket">[<em>Weird, huh? See the 1965 Exposé.</em>]</span> The extant record is the longitudinal case study (Phase 5) and this series.</p>
     </div>
     <div class="rs-content" id="p12a">
       <div class="rs-section-h">Abstract</div>
-      <p class="rs-para"><em>Candida albicans</em> possesses confirmed receptors or binding proteins for estrogen, luteinizing hormone, corticosteroids, androgens, and acetylcholine, plus environmental sensors for glucose, lactate, methionine, temperature, CO₂, pH, amino acids, and oxygen tension. It modulates host dopaminergic signaling, diverts tryptophan from serotonin synthesis, competes for arachidonic acid at the prostaglandin/endocannabinoid branch point, triggers mast cell degranulation, and governs endocannabinoid tone. Through pituitary colonization and endocannabinoid-mediated signaling, it has indirect access to every endocrine axis the pituitary controls. This receptor and modulatory inventory maps mechanically onto dozens of conditions whose textbook descriptions include "unknown etiology" or "multifactorial" — including depression, autoimmune disease, obesity, migraine, fibromyalgia, PCOS, endometriosis, dysautonomia, chronic fatigue, irritable bowel syndrome, and substance use disorders. Conservative aggregation of U.S. cost-of-illness estimates across these categories exceeds $2 trillion annually, representing approximately 40% of the nation's $5.3 trillion in total healthcare expenditure.</p>
-      <p class="rs-para">This paper maps each organism interface to its associated condition cluster, quantifies the economic burden by category, and argues that the current therapeutic paradigm of treating these conditions as independent diseases constitutes the largest misallocation of medical resources in history. A game-theoretic analysis demonstrates that after approximately one million years of coevolution, the host-organism fitness coupling is obligate: elimination of the organism produces iatrogenic harm, while unmanaged colonization produces the chronic disease burden documented here. The only viable strategy is management of the phase transitions that reset colonization density to levels where maintenance functions operate without pathological outputs overwhelming host compensatory capacity. Under managed conditions, the organism's maintenance functions — glucose regulation, cholesterol management, immune calibration, cardiovascular governance, infection suppression — produce the physiological platform designated <em>Homo candidus</em>.</p>
-      <p class="rs-para">The organism's program is designed to maintain the host, not destroy it, and the longitudinal case study (Craddock, 2026c) documents over thirty years of survival in this state without a single physician recognizing the condition. The conditions that currently define the aging trajectory — cardiovascular disease, metabolic deterioration, immune failure, neurodegeneration — are consequences of unmanaged program advancement, not inevitable features of aging. If phase transition intervals can be maintained, the implications for human longevity are measured not in years but in decades. This is not the first time the thread was found; a 1960s UK research corridor converging on the same relationship was dismantled and buried (Craddock, 2026e). The difference now is that the data are published, the framework is citable, and the archive is distributed beyond the reach of any single institution.</p>
+      <p class="rs-para"><em>Candida albicans</em> possesses confirmed receptors or binding proteins for estrogen, luteinizing hormone, corticosteroids, androgens, and acetylcholine, plus environmental sensors for glucose, lactate, methionine, temperature, CO₂, pH, amino acids, and oxygen tension. It modulates host dopaminergic signaling, diverts tryptophan from serotonin synthesis, competes for arachidonic acid at the prostaglandin/endocannabinoid branch point, triggers mast cell degranulation, and governs endocannabinoid tone. Through pituitary colonization and endocannabinoid-mediated signaling, it has indirect access to every endocrine axis the pituitary controls. This receptor and modulatory inventory maps mechanically onto dozens of conditions whose textbook descriptions include "unknown etiology" or "multifactorial," including depression, autoimmune disease, obesity, migraine, fibromyalgia, PCOS, endometriosis, dysautonomia, chronic fatigue, irritable bowel syndrome, and substance use disorders. Conservative aggregation of U.S. cost-of-illness estimates across these categories exceeds $2 trillion annually, representing approximately 40% of the nation's $5.3 trillion in total healthcare expenditure.</p>
+      <p class="rs-para">This paper maps each organism interface to its associated condition cluster, quantifies the economic burden by category, and argues that the current therapeutic paradigm of treating these conditions as independent diseases constitutes the largest misallocation of medical resources in history. A game-theoretic analysis demonstrates that after approximately one million years of coevolution, the host-organism fitness coupling is obligate: elimination of the organism produces iatrogenic harm, while unmanaged colonization produces the chronic disease burden documented here. The only viable strategy is management of the phase transitions that reset colonization density to levels where maintenance functions operate without pathological outputs overwhelming host compensatory capacity. Under managed conditions, the organism's maintenance functions — glucose regulation, cholesterol management, immune calibration, cardiovascular governance, infection suppression — produce the physiological platform designated <em>Homo candidus</em>. The cadaveric pituitary growth hormone archive (Jaunmuktane 2015; Purro 2018; Banerjee 2024), conventionally read as evidence of prion-like Aβ transmission, is reinterpreted under the framework as iatrogenic transfer of stuck-state <em>Candida</em> from donor to recipient, with Aβ functioning as host antimicrobial encapsulation residue rather than the transmissible agent. The reading generates an empirical fork testable with existing methodology and a donation-screening implication that extends beyond Aβ assays to organism burden and colonization-state markers across the broader biological supply chain.</p>
+      <p class="rs-para">The organism's program is designed to maintain the host, not destroy it, and the longitudinal case study (Craddock, Case Study) documents over thirty years of survival in this state without a single physician recognizing the condition. The conditions that currently define the aging trajectory — cardiovascular disease, metabolic deterioration, immune failure, neurodegeneration — are consequences of unmanaged program advancement, not inevitable features of aging. If phase transition intervals can be maintained, the implications for human longevity are measured not in years but in decades. This is not the first time the thread was found; a 1960s UK research corridor converging on the same relationship was dismantled and buried (Craddock, Exposé). The difference now is that the data are published, the framework is citable, and the archive is distributed beyond the reach of any single institution.</p>
     </div>
   </div>
 
   <!-- ============================================================ PAPER 13 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="focal-infections">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">13.</span>
+      <a class="rs-paper-num" href="#focal-infections" data-slug="focal-infections" title="Copy direct link">13.</a>
       <h2 class="rs-paper-title">Focal Infections 2.0 — Candida albicans and Dysbiosis</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p13s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1192,9 +1210,9 @@
   </div>
 
   <!-- ============================================================ PAPER 14 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="expose">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">14.</span>
+      <a class="rs-paper-num" href="#expose" data-slug="expose" title="Copy direct link">14.</a>
       <h2 class="rs-paper-title">Kill It! Candida albicans — The Symbiote They Didn't Want You to See</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p14s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1222,9 +1240,9 @@
   </div>
 
   <!-- ============================================================ PAPER 15 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="ce-ibs">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">15.</span>
+      <a class="rs-paper-num" href="#ce-ibs" data-slug="ce-ibs" title="Copy direct link">15.</a>
       <h2 class="rs-paper-title">Clear Evidence, No Trial — Mycobiome IBS and Antifungals</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p15s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1233,8 +1251,8 @@
         <a class="rs-doi-btn" href="https://doi.org/10.5281/zenodo.19645403" target="_blank" rel="noopener">DOI ↗</a>
       </div>
     </div>
-    <div class="rs-paper-subrow">
-      <span class="rs-paper-subnum">↳</span>
+    <div class="rs-paper-subrow" id="ce-ibs-protocol">
+      <a class="rs-paper-subnum" href="#ce-ibs-protocol" data-slug="ce-ibs-protocol" title="Copy direct link to protocol">↳</a>
       <span class="rs-paper-subtitle">Pre-Registered Trial Protocol</span>
       <div class="rs-paper-actions">
         <a class="rs-doi-btn" href="https://doi.org/10.5281/zenodo.19646550" target="_blank" rel="noopener">DOI ↗</a>
@@ -1266,9 +1284,9 @@
   <p class="rs-case-studies-intro">Three longitudinal case studies documenting a single subject — the author — across 52 years. Shared framework, different windows.</p>
 
   <!-- ============================================================ PAPER 16 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="todic">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">16.</span>
+      <a class="rs-paper-num" href="#todic" data-slug="todic" title="Copy direct link">16.</a>
       <h2 class="rs-paper-title">Terminal Onset Diabetes Insipidus With Candidiasis Majeure — Longitudinal Case Study, Birth through Stage 5 Threshold, 1969–2022</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p16s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1298,9 +1316,9 @@
   </div>
 
   <!-- ============================================================ PAPER 17 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="hemodynamic-2018">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">17.</span>
+      <a class="rs-paper-num" href="#hemodynamic-2018" data-slug="hemodynamic-2018" title="Copy direct link">17.</a>
       <h2 class="rs-paper-title">Acute Hemodynamic Decompensation Following Routine Phlebotomy — A Five-Week Longitudinal Provocation Sequence</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p17s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1328,9 +1346,9 @@
   </div>
 
   <!-- ============================================================ PAPER 18 -->
-  <div class="rs-paper-row">
+  <div class="rs-paper-row" id="phase-5">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">18.</span>
+      <a class="rs-paper-num" href="#phase-5" data-slug="phase-5" title="Copy direct link">18.</a>
       <h2 class="rs-paper-title">Phase 5 of a 31-Year Managed Symbiont Progression — A Longitudinal Case Study</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="p18s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1360,9 +1378,9 @@
   <!-- ============================================================ SEED MASTER -->
   <hr class="rs-architect-divider">
 
-  <div class="rs-paper-row rs-seed-master">
+  <div class="rs-paper-row rs-seed-master" id="seed-master">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">◆</span>
+      <a class="rs-paper-num" href="#seed-master" data-slug="seed-master" title="Copy direct link">◆</a>
       <h2 class="rs-paper-title">The Redacted Science Paper Seed Master</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="seedmaster-s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1415,9 +1433,9 @@
   <h3 class="rs-series-group-h">AS# — Stuck State Series</h3>
 
   <!-- ============================================================ AS#001 Endometriosis -->
-  <div class="rs-paper-row rs-architect-row">
+  <div class="rs-paper-row rs-architect-row" id="endometriosis">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">AS#001</span>
+      <a class="rs-paper-num" href="#endometriosis" data-slug="endometriosis" title="Copy direct link">AS#001</a>
       <h2 class="rs-paper-title">Endometriosis as Organism-Directed Tissue Recruitment</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="as001-s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1449,9 +1467,9 @@
   </div>
 
   <!-- ============================================================ AS#017 Autism Spectrum Disorder -->
-  <div class="rs-paper-row rs-architect-row">
+  <div class="rs-paper-row rs-architect-row" id="autism">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">AS#017</span>
+      <a class="rs-paper-num" href="#autism" data-slug="autism" title="Copy direct link">AS#017</a>
       <h2 class="rs-paper-title">Autism Spectrum Disorder as Developmental Stuck-State</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="as017-s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1484,9 +1502,9 @@
   </div>
 
   <!-- ============================================================ AS#019 Addiction -->
-  <div class="rs-paper-row rs-architect-row">
+  <div class="rs-paper-row rs-architect-row" id="addiction">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">AS#019</span>
+      <a class="rs-paper-num" href="#addiction" data-slug="addiction" title="Copy direct link">AS#019</a>
       <h2 class="rs-paper-title">Addiction as Stuck-State Substrate Lock-In</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="as019-s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1519,9 +1537,9 @@
   </div>
 
   <!-- ============================================================ AM#022 Arachidonic Acid Branch Point -->
-  <div class="rs-paper-row rs-architect-row">
+  <div class="rs-paper-row rs-architect-row" id="aa-branch-point">
     <div class="rs-paper-header">
-      <span class="rs-paper-num">AM#022</span>
+      <a class="rs-paper-num" href="#aa-branch-point" data-slug="aa-branch-point" title="Copy direct link">AM#022</a>
       <h2 class="rs-paper-title">The Arachidonic Acid Branch Point: External Empirical Confirmation</h2>
       <div class="rs-paper-actions">
         <button class="rs-toggle" data-target="am022-s" aria-expanded="false">Summary<span class="rs-caret">▼</span></button>
@@ -1669,6 +1687,30 @@
       }
     });
   }
+
+  // Clickable paper number — copy direct link with ✓ feedback
+  document.querySelectorAll('a.rs-paper-num, a.rs-paper-subnum').forEach(function(el) {
+    el.addEventListener('click', function(e) {
+      var slug = el.dataset.slug;
+      var url = window.location.origin + window.location.pathname + '#' + slug;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        e.preventDefault();
+        navigator.clipboard.writeText(url).then(function() {
+          var original = el.textContent;
+          el.textContent = '✓';
+          el.classList.add('rs-copied');
+          setTimeout(function() {
+            el.textContent = original;
+            el.classList.remove('rs-copied');
+          }, 1000);
+        }).catch(function() {
+          // Clipboard failed — fall back to anchor scroll
+          window.location.hash = slug;
+        });
+      }
+      // else: let the native anchor handle the click (no clipboard API)
+    });
+  });
 </script>
 
 </body>
